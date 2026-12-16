@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b13"><title>Astra AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">✳</div><div><div class="brand-name">astra<span>.</span></div><div class="brand-sub">YOUR AI SPACE</div></div></div>
+      <button class="new-chat" id="newChat"><span>＋</span> New chat</button>
+      <div class="side-label">WORKSPACE</div>
+      <button class="nav-item active"><span>◈</span> Assistant</button>
+      <button class="nav-item" id="focusPrompt"><span>⌘</span> Writing help</button>
+      <button class="nav-item" id="codePrompt"><span>〈/〉</span> Coding help</button>
+      <div class="sidebar-bottom"><div class="profile"><div class="avatar">A</div><div><b>Astra AI</b><small>Personal assistant</small></div><span class="dots">•••</span></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div class="crumb">Workspace <span>/</span> <b>Assistant</b></div><div class="top-right"><span class="status-dot"></span><span>AI assistant</span><button class="top-icon" title="New chat" id="topNew">＋</button></div></header>
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="orb-wrap"><div class="orb"><span>✳</span></div><div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div></div>
+          <div class="eyebrow"><span class="status-dot"></span> YOUR PERSONAL AI</div>
+          <h1>What can I help<br>you <em>create</em> today?</h1>
+          <p class="welcome-copy">Ideas, answers, plans, code — let's make something happen.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Help me plan a productive day."><span class="s-icon purple">✧</span><span><b>Plan my day</b><small>Turn ideas into action</small></span><span class="arrow">↗</span></button>
+            <button class="suggestion" data-prompt="Help me write a professional email."><span class="s-icon blue">✎</span><span><b>Write something</b><small>Emails, posts and more</small></span><span class="arrow">↗</span></button>
+            <button class="suggestion" data-prompt="Give me a creative business idea I can start online."><span class="s-icon orange">◈</span><span><b>Explore ideas</b><small>Find my next big thing</small></span><span class="arrow">↗</span></button>
+            <button class="suggestion" data-prompt="Explain a coding concept to me in simple terms."><span class="s-icon green">⌘</span><span><b>Help me code</b><small>Build and debug</small></span><span class="arrow">↗</span></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+      <footer class="composer-wrap"><form class="composer" id="chatForm"><textarea id="prompt" rows="1" placeholder="Message Astra..." aria-label="Message Astra"></textarea><div class="composer-tools"><div class="composer-hint"><span>↵</span> Enter to send · Shift + Enter for new line</div><button class="send-btn" id="sendBtn" type="submit" aria-label="Send message">↑</button></div></form><div class="disclaimer">Astra can make mistakes. Check important information.</div></footer>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body></html>
