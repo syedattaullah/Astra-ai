@@ -1,0 +1,22 @@
+ASTRA AI — DEPLOY FROM YOUR SAMSUNG
+
+1. Open Chrome and sign in to GitHub (github.com).
+2. Create a new repository named astra-ai. Keep it Private if you prefer.
+3. Open the repository, choose Add file > Upload files.
+4. Extract the astra-ai.zip first, then upload the CONTENTS of the astra-ai folder (including package.json, server.js, public folder, and render.yaml). Do NOT upload a .env file or API key.
+5. Commit the uploaded files.
+6. Open render.com and sign in. Create a Web Service and connect the astra-ai GitHub repository.
+7. Use these settings if asked:
+   Build command: npm install
+   Start command: npm start
+   Runtime: Node
+8. In Render's Environment section, add:
+   OPENAI_API_KEY = your API key
+   OPENAI_MODEL = gpt-4.1-mini
+9. Create the Web Service and wait for deployment. Render will show a public URL ending in onrender.com. Open that URL on your Samsung.
+
+IMPORTANT:
+- Never paste your API key into GitHub, chat, or website code. Add it only in Render's private Environment settings.
+- API usage is billed separately from ChatGPT. Check costs and limits before enabling it.
+- A Render free service may sleep when idle and take a little time to wake up.
+- If you are under 18, ask a parent/guardian to help with accounts, API access, and billing.
